@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<units xmlns="http://www.elsevier.com/xml/ani/ani" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ce="http://www.elsevier.com/xml/ani/common" xsi:schemaLocation="http://www.elsevier.com/xml/ani/ani http://www.elsevier.com/xml/ani/ani515-input.xsd">
+<unit type="BATCH">
+<unit-info>
+<unit-id>1</unit-id>
+<order-id>1</order-id>
+<parcel-id>none</parcel-id>
+<supplier-id>5</supplier-id>
+<timestamp>2025-11-06T14.28.23</timestamp>
+</unit-info>
+<unit-content>
+<bibrecord>
+<item-info>
+<status state="new" stage="S300"/>
+<itemidlist>
+<itemid idtype="TPB-ID"/>
+</itemidlist>
+</item-info>
+<head>
+<citation-info>
+<citation-type code="bk"/>
+<citation-language xml:lang="ENG"/>
+</citation-info>
+<citation-title/>
+<source type="book" country="">
+<sourcetitle/>
+<sourcetitle-abbrev/>
+<isbn type="print" length="10"/>
+<isbn type="print" length="13"/>
+<isbn type="electronic" length="10"/>
+<isbn type="electronic" length="13"/>
+<volisspag>
+<page-information>
+<pages>
+<first-page/>
+<last-page/>
+</pages>
+</page-information>
+</volisspag>
+<publicationyear first=""/>
+<publicationdate>
+<year/>
+<month>01</month>
+<day>01</day>
+</publicationdate>
+<website type="item">
+<ce:e-address type="url"/>
+</website>
+<publisher>
+<publishername/>
+</publisher>
+</source>
+<enhancement>
+<classificationgroup>
+<classifications type="ASJC">
+<classification>
+<classification-code/>
+</classification>
+</classifications>
+</classificationgroup>
+</enhancement>
+</head>
+<tail>
+<bibliography refcount="5">
+<reference seq="1">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Rapid transition from continental breakup to igneous oceanic crust in the South China Sea</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>H.C.</ce:initials>
+<ce:surname>Larsen</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>G.</ce:initials>
+<ce:surname>Mohn</ce:surname>
+</author>
+<author seq="3">
+<ce:initials>M.</ce:initials>
+<ce:surname>Nirrengarten</ce:surname>
+</author>
+<author seq="4">
+<ce:initials>Z.</ce:initials>
+<ce:surname>Sun</ce:surname>
+</author>
+<author seq="5">
+<ce:initials>J.</ce:initials>
+<ce:surname>Stock</ce:surname>
+</author>
+<author seq="6">
+<ce:initials>Z.</ce:initials>
+<ce:surname>Jian</ce:surname>
+</author>
+<author seq="7">
+<ce:initials>A.</ce:initials>
+<ce:surname>Klaus</ce:surname>
+</author>
+<author seq="8">
+<ce:initials>C.</ce:initials>
+<ce:surname>Alvarez-Zarikian</ce:surname>
+</author>
+<author seq="9">
+<ce:initials>J.</ce:initials>
+<ce:surname>Boaga</ce:surname>
+</author>
+<author seq="10">
+<ce:initials>S.</ce:initials>
+<ce:surname>Bowden</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Nature Geoscience</ref-sourcetitle>
+<ref-publicationyear first="2018"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>11</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>782</first-page>
+<last-page>789</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Larsen, H.C., Mohn, G., Nirrengarten, M., Sun, Z., Stock, J., Jian, Z., Klaus, A., Alvarez-Zarikian, C., Boaga, J., Bowden, S. (2018). Rapid transition from continental breakup to igneous oceanic crust in the South China Sea. Nature Geoscience, 11, 782–789.</ref-fulltext>
+<ce:source-text>Larsen, H.C., Mohn, G., Nirrengarten, M., Sun, Z., Stock, J., Jian, Z., Klaus, A., Alvarez-Zarikian, C., Boaga, J., Bowden, S. (2018). Rapid transition from continental breakup to igneous oceanic crust in the South China Sea. Nature Geoscience, 11, 782–789.</ce:source-text>
+</reference>
+<reference seq="2">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Half graben versus large-offset low-angle normal fault: Importance of keeping cool during normal faulting. Journal of Geophysical Research: Solid Earth, 107</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>L.L.</ce:initials>
+<ce:surname>Lavier</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>W.R.</ce:initials>
+<ce:surname>Buck</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>ETG 8-1–ETG</ref-sourcetitle>
+<ref-publicationyear first="2002"/>
+<volisspag>
+<page-information>
+<pages>
+<first-page>8</first-page>
+<last-page>13</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Lavier, L.L. and Buck, W.R. (2002). Half graben versus large-offset low-angle normal fault: Importance of keeping cool during normal faulting. Journal of Geophysical Research: Solid Earth, 107, ETG 8-1–ETG 8-13.</ref-fulltext>
+<ce:source-text>Lavier, L.L. and Buck, W.R. (2002). Half graben versus large-offset low-angle normal fault: Importance of keeping cool during normal faulting. Journal of Geophysical Research: Solid Earth, 107, ETG 8-1–ETG 8-13.</ce:source-text>
+</reference>
+<reference seq="3">
+<ref-info>
+<ref-title>
+<ref-titletext-english>A mechanism to thin the continental lithosphere at magma-poor margins</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>L.L.</ce:initials>
+<ce:surname>Lavier</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>G.</ce:initials>
+<ce:surname>Manatschal</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Nature</ref-sourcetitle>
+<ref-publicationyear first="2006"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>440</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>324</first-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Lavier, L.L. and Manatschal, G. (2006). A mechanism to thin the continental lithosphere at magma-poor margins. Nature, 440, 324.</ref-fulltext>
+<ce:source-text>Lavier, L.L. and Manatschal, G. (2006). A mechanism to thin the continental lithosphere at magma-poor margins. Nature, 440, 324.</ce:source-text>
+</reference>
+<reference seq="4">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Factors controlling normal fault offset in an ideal brittle layer</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>L.L.</ce:initials>
+<ce:surname>Lavier</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>W.R.</ce:initials>
+<ce:surname>Buck</ce:surname>
+</author>
+<author seq="3">
+<ce:initials>A.N.</ce:initials>
+<ce:surname>Poliakov</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Journal of Geophysical Research</ref-sourcetitle>
+<ref-publicationyear first="2000"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>105</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>431</first-page>
+<last-page>423</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Lavier, L.L., Buck, W.R., Poliakov, A.N. (2000). Factors controlling normal fault offset in an ideal brittle layer. Journal of Geophysical Research, 105, 431–423.</ref-fulltext>
+<ce:source-text>Lavier, L.L., Buck, W.R., Poliakov, A.N. (2000). Factors controlling normal fault offset in an ideal brittle layer. Journal of Geophysical Research, 105, 431–423.</ce:source-text>
+</reference>
+<reference seq="5">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Passive margins: A model of formation</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>X.</ce:initials>
+<ce:surname>Le Pichon</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>J.C.</ce:initials>
+<ce:surname>Sibuet</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Journal of Geophysical Research: Solid Earth</ref-sourcetitle>
+<ref-publicationyear first="1981"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>86</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>3708</first-page>
+<last-page>3720</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Le Pichon, X. and Sibuet, J.C. (1981). Passive margins: A model of formation. Journal of Geophysical Research: Solid Earth, 86, 3708–3720.</ref-fulltext>
+<ce:source-text>Le Pichon, X. and Sibuet, J.C. (1981). Passive margins: A model of formation. Journal of Geophysical Research: Solid Earth, 86, 3708–3720.</ce:source-text>
+</reference>
+</bibliography>
+</tail>
+</bibrecord>
+</unit-content>
+</unit>
+</units>

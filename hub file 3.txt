@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<units xmlns="http://www.elsevier.com/xml/ani/ani" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ce="http://www.elsevier.com/xml/ani/common" xsi:schemaLocation="http://www.elsevier.com/xml/ani/ani http://www.elsevier.com/xml/ani/ani515-input.xsd">
+<unit type="BATCH">
+<unit-info>
+<unit-id>1</unit-id>
+<order-id>1</order-id>
+<parcel-id>none</parcel-id>
+<supplier-id>5</supplier-id>
+<timestamp>2025-11-06T14.54.07</timestamp>
+</unit-info>
+<unit-content>
+<bibrecord>
+<item-info>
+<status state="new" stage="S300"/>
+<itemidlist>
+<itemid idtype="TPB-ID"/>
+</itemidlist>
+</item-info>
+<head>
+<citation-info>
+<citation-type code="bk"/>
+<citation-language xml:lang="ENG"/>
+</citation-info>
+<citation-title/>
+<source type="book" country="">
+<sourcetitle/>
+<sourcetitle-abbrev/>
+<isbn type="print" length="10"/>
+<isbn type="print" length="13"/>
+<isbn type="electronic" length="10"/>
+<isbn type="electronic" length="13"/>
+<volisspag>
+<page-information>
+<pages>
+<first-page/>
+<last-page/>
+</pages>
+</page-information>
+</volisspag>
+<publicationyear first=""/>
+<publicationdate>
+<year/>
+<month>01</month>
+<day>01</day>
+</publicationdate>
+<website type="item">
+<ce:e-address type="url"/>
+</website>
+<publisher>
+<publishername/>
+</publisher>
+</source>
+<enhancement>
+<classificationgroup>
+<classifications type="ASJC">
+<classification>
+<classification-code/>
+</classification>
+</classifications>
+</classificationgroup>
+</enhancement>
+</head>
+<tail>
+<bibliography refcount="10">
+<reference seq="1">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Rifting and subsidence on passive continental margins in the North East Atlantic</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>L.</ce:initials>
+<ce:surname>Montadert</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>D.</ce:initials>
+<ce:surname>Roberts</ce:surname>
+</author>
+<author seq="3">
+<ce:initials>G.</ce:initials>
+<ce:surname>Auffret</ce:surname>
+</author>
+<author seq="4">
+<ce:initials>W.</ce:initials>
+<ce:surname>Bock</ce:surname>
+</author>
+<author seq="5">
+<ce:initials>P.</ce:initials>
+<ce:surname>Dupeuble</ce:surname>
+</author>
+<author seq="6">
+<ce:initials>E.</ce:initials>
+<ce:surname>Hailwood</ce:surname>
+</author>
+<author seq="7">
+<ce:initials>W.</ce:initials>
+<ce:surname>Harrison</ce:surname>
+</author>
+<author seq="8">
+<ce:initials>H.</ce:initials>
+<ce:surname>Kagami</ce:surname>
+</author>
+<author seq="9">
+<ce:initials>D.</ce:initials>
+<ce:surname>Lumsden</ce:surname>
+</author>
+<author seq="10">
+<ce:initials>C.</ce:initials>
+<ce:surname>Muller</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Nature</ref-sourcetitle>
+<ref-publicationyear first="1977"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>268</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>305</first-page>
+<last-page>309</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Montadert, L., Roberts, D., Auffret, G., Bock, W., DuPeuble, P., Hailwood, E., Harrison, W., Kagami, H., Lumsden, D., Muller, C. (1977). Rifting and subsidence on passive continental margins in the North East Atlantic. Nature, 268, 305–309.</ref-fulltext>
+<ce:source-text>Montadert, L., Roberts, D., Auffret, G., Bock, W., DuPeuble, P., Hailwood, E., Harrison, W., Kagami, H., Lumsden, D., Muller, C. (1977). Rifting and subsidence on passive continental margins in the North East Atlantic. Nature, 268, 305–309.</ce:source-text>
+</reference>
+<reference seq="2">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Contemporaneous mass extinctions, continental flood basalts, and “impact signals”: Are mantle plume-induced lithospheric gas explosions the causal link?</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>J.P.</ce:initials>
+<ce:surname>Morgan</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>T.</ce:initials>
+<ce:surname>Reston</ce:surname>
+</author>
+<author seq="3">
+<ce:initials>C.</ce:initials>
+<ce:surname>Ranero</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Earth and Planetary Science Letters</ref-sourcetitle>
+<ref-publicationyear first="2004"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>217</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>263</first-page>
+<last-page>284</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Morgan, J.P., Reston, T., Ranero, C. (2004). Contemporaneous mass extinctions, continental flood basalts, and “impact signals”: Are mantle plume-induced lithospheric gas explosions the causal link? Earth and Planetary Science Letters, 217, 263–284.</ref-fulltext>
+<ce:source-text>Morgan, J.P., Reston, T., Ranero, C. (2004). Contemporaneous mass extinctions, continental flood basalts, and “impact signals”: Are mantle plume-induced lithospheric gas explosions the causal link? Earth and Planetary Science Letters, 217, 263–284.</ce:source-text>
+</reference>
+<reference seq="3">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Contemporaneous mass extinctions, continental flood basalts, and “impact signals”: Are mantle plume-induced lithospheric gas explosions the causal link?</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>J.P.</ce:initials>
+<ce:surname>Morgan</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>T.J.</ce:initials>
+<ce:surname>Reston</ce:surname>
+</author>
+<author seq="3">
+<ce:initials>C.R.</ce:initials>
+<ce:surname>Ranero</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Earth and Planetary Science Letters</ref-sourcetitle>
+<ref-publicationyear first="2005"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>3</vol-first>
+<iss-first>236</iss-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>938</first-page>
+<last-page>941</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Morgan, J.P., Reston, T.J., Ranero, C.R. (2005). Contemporaneous mass extinctions, continental flood basalts, and “impact signals”: Are mantle plume-induced lithospheric gas explosions the causal link? Earth and Planetary Science Letters, 3(236), 938–941.</ref-fulltext>
+<ce:source-text>Morgan, J.P., Reston, T.J., Ranero, C.R. (2005). Contemporaneous mass extinctions, continental flood basalts, and “impact signals”: Are mantle plume-induced lithospheric gas explosions the causal link? Earth and Planetary Science Letters, 3(236), 938–941.</ce:source-text>
+</reference>
+<reference seq="4">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Causes and consequences of asymmetric lateral plume flow during South Atlantic rifting</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>J.P.</ce:initials>
+<ce:surname>Morgan</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>J.M.</ce:initials>
+<ce:surname>Taramón</ce:surname>
+</author>
+<author seq="3">
+<ce:initials>M.</ce:initials>
+<ce:surname>Araujo</ce:surname>
+</author>
+<author seq="4">
+<ce:initials>J.</ce:initials>
+<ce:surname>Hasenclever</ce:surname>
+</author>
+<author seq="5">
+<ce:initials>M.</ce:initials>
+<ce:surname>Pérez-Gussinyé</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Proceedings of the National Academy of Sciences</ref-sourcetitle>
+<ref-publicationyear first="2020"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>117</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>27877</first-page>
+<last-page>27883</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Morgan, J.P., Taramón, J.M., Araujo, M., Hasenclever, J., Pérez-Gussinyé, M. (2020). Causes and consequences of asymmetric lateral plume flow during South Atlantic rifting. Proceedings of the National Academy of Sciences, 117, 27877–27883.</ref-fulltext>
+<ce:source-text>Morgan, J.P., Taramón, J.M., Araujo, M., Hasenclever, J., Pérez-Gussinyé, M. (2020). Causes and consequences of asymmetric lateral plume flow during South Atlantic rifting. Proceedings of the National Academy of Sciences, 117, 27877–27883.</ce:source-text>
+</reference>
+<reference seq="5">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Rift reactivation and migration during multiphase extension</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>J.B.</ce:initials>
+<ce:surname>Naliboff</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>S.J.</ce:initials>
+<ce:surname>Buiter</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Earth and Planetary Science Letters</ref-sourcetitle>
+<ref-publicationyear first="2015"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>421</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>58</first-page>
+<last-page>67</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Naliboff, J.B. and Buiter, S.J. (2015). Rift reactivation and migration during multiphase extension. Earth and Planetary Science Letters, 421, 58–67.</ref-fulltext>
+<ce:source-text>Naliboff, J.B. and Buiter, S.J. (2015). Rift reactivation and migration during multiphase extension. Earth and Planetary Science Letters, 421, 58–67.</ce:source-text>
+</reference>
+<reference seq="6">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Complex fault interaction controls continental rifting</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>J.B.</ce:initials>
+<ce:surname>Naliboff</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>S.J.</ce:initials>
+<ce:surname>Buiter</ce:surname>
+</author>
+<author seq="3">
+<ce:initials>G.</ce:initials>
+<ce:surname>Péron-Pinvidic</ce:surname>
+</author>
+<author seq="4">
+<ce:initials>P.T.</ce:initials>
+<ce:surname>Osmundsen</ce:surname>
+</author>
+<author seq="5">
+<ce:initials>J.</ce:initials>
+<ce:surname>Tetreault</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Nature Communications</ref-sourcetitle>
+<ref-publicationyear first="2017"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>8</vol-first>
+<iss-first>1</iss-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>1</first-page>
+<last-page>9</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Naliboff, J.B., Buiter, S.J., Péron-Pinvidic, G., Osmundsen, P.T., Tetreault, J. (2017). Complex fault interaction controls continental rifting. Nature Communications, 8(1), 1–9.</ref-fulltext>
+<ce:source-text>Naliboff, J.B., Buiter, S.J., Péron-Pinvidic, G., Osmundsen, P.T., Tetreault, J. (2017). Complex fault interaction controls continental rifting. Nature Communications, 8(1), 1–9.</ce:source-text>
+</reference>
+<reference seq="7">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Formation of volcanic rifted margins: Are temperature anomalies required?</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>T.K.</ce:initials>
+<ce:surname>Nielsen</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>J.R.</ce:initials>
+<ce:surname>Hopper</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Geophysical Research Letters</ref-sourcetitle>
+<ref-publicationyear first="2002"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>29</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>1811</first-page>
+<last-page>1814</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Nielsen, T.K. and Hopper, J.R. (2002). Formation of volcanic rifted margins: Are temperature anomalies required? Geophysical Research Letters, 29, 1811–1814.</ref-fulltext>
+<ce:source-text>Nielsen, T.K. and Hopper, J.R. (2002). Formation of volcanic rifted margins: Are temperature anomalies required? Geophysical Research Letters, 29, 1811–1814.</ce:source-text>
+</reference>
+<reference seq="8">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Modes of extensional faulting controlled by surface processes</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>J.A.</ce:initials>
+<ce:surname>Olive</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>M.D.</ce:initials>
+<ce:surname>Behn</ce:surname>
+</author>
+<author seq="3">
+<ce:initials>L.C.</ce:initials>
+<ce:surname>Malatesta</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Geophysical Research Letters</ref-sourcetitle>
+<ref-publicationyear first="2014"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>41</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>6725</first-page>
+<last-page>6733</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Olive, J.A., Behn, M.D., Malatesta, L.C. (2014). Modes of extensional faulting controlled by surface processes. Geophysical Research Letters, 41, 6725–6733.</ref-fulltext>
+<ce:source-text>Olive, J.A., Behn, M.D., Malatesta, L.C. (2014). Modes of extensional faulting controlled by surface processes. Geophysical Research Letters, 41, 6725–6733.</ce:source-text>
+</reference>
+<reference seq="9">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Styles of extension offshore mid-Norway and implications for mechanisms of crustal thinning at passive margins</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>P.</ce:initials>
+<ce:surname>Osmundsen</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>J.</ce:initials>
+<ce:surname>Ebbing</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>Tectonics</ref-sourcetitle>
+<ref-publicationyear first="2008"/>
+<volisspag>
+<page-information>
+<pages>
+<first-page>27</first-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Osmundsen, P. and Ebbing, J. (2008). Styles of extension offshore mid-Norway and implications for mechanisms of crustal thinning at passive margins. Tectonics, 27.</ref-fulltext>
+<ce:source-text>Osmundsen, P. and Ebbing, J. (2008). Styles of extension offshore mid-Norway and implications for mechanisms of crustal thinning at passive margins. Tectonics, 27.</ce:source-text>
+</reference>
+<reference seq="10">
+<ref-info>
+<ref-title>
+<ref-titletext-english>Are fem solutions of incompressible flows really incompressible? (or how simple flows can casuse headaches!)</ref-titletext-english>
+</ref-title>
+<ref-authors>
+<author seq="1">
+<ce:initials>D.</ce:initials>
+<ce:surname>Pelletier</ce:surname>
+</author>
+<author seq="2">
+<ce:initials>A.</ce:initials>
+<ce:surname>Fortin</ce:surname>
+</author>
+<author seq="3">
+<ce:initials>R.</ce:initials>
+<ce:surname>Camarero</ce:surname>
+</author>
+</ref-authors>
+<ref-sourcetitle>International Journal for Numerical Methods in Fluids</ref-sourcetitle>
+<ref-publicationyear first="1989"/>
+<volisspag>
+<volume-issue-number>
+<vol-first>9</vol-first>
+</volume-issue-number>
+<page-information>
+<pages>
+<first-page>99</first-page>
+<last-page>112</last-page>
+</pages>
+</page-information>
+</volisspag>
+</ref-info>
+<ref-fulltext>Pelletier, D., Fortin, A., Camarero, R. (1989). Are fem solutions of incompressible flows really incompressible? (or how simple flows can casuse headaches!). International Journal for Numerical Methods in Fluids, 9, 99–112.</ref-fulltext>
+<ce:source-text>Pelletier, D., Fortin, A., Camarero, R. (1989). Are fem solutions of incompressible flows really incompressible? (or how simple flows can casuse headaches!). International Journal for Numerical Methods in Fluids, 9, 99–112.</ce:source-text>
+</reference>
+</bibliography>
+</tail>
+</bibrecord>
+</unit-content>
+</unit>
+</units>
